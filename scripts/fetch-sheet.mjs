@@ -2,6 +2,10 @@
 // Usage: npm run sheet -- 4        (one list)
 //        npm run sheet -- 4 5 6    (several)
 //        npm run sheet             (scan LIST 1.. until a tab is missing — prints a summary)
+//        npm run sheet -- diff     (which tabs are visible to students + what differs from src/data/lessons)
+import fs from 'node:fs';
+import { pathToFileURL } from 'node:url';
+
 const SHEET_ID = '1rH0Q_ztqDhj3Eqb1GpZiK7v88rTwYLSe9i96AK_2bDU';
 const GRAMMAR_COL = 11; // column L
 
@@ -50,8 +54,42 @@ async function fetchList(n) {
   return { list: n, label, vocabCount: vocabulary.length, vocabulary, grammar };
 }
 
+// Tabs the teacher has not hidden. Hidden tabs are still readable through the CSV URL,
+// so "visible" is what tells us a list has been released to the class.
+async function visibleTabs() {
+  const html = await (await fetch(`https://docs.google.com/spreadsheets/d/${SHEET_ID}/htmlview`)).text();
+  return [...html.matchAll(/\{name: "([^"]+)"/g)].map((m) => m[1]);
+}
+
+async function diff() {
+  const tabs = await visibleTabs();
+  console.log(`Visible tabs: ${tabs.join(', ')}`);
+  const lessonDir = new URL('../src/data/lessons/', import.meta.url);
+  for (const n of tabs.map((t) => t.match(/^LIST (\d+)$/)?.[1]).filter(Boolean).map(Number)) {
+    const file = new URL(`list-${String(n).padStart(2, '0')}.js`, lessonDir);
+    const sheet = await fetchList(n);
+    if (!fs.existsSync(file)) {
+      console.log(`LIST ${n}: NEW — "${sheet.label}", ${sheet.vocabCount} words, grammar: ${sheet.grammar.map((g) => g.title).join(' | ')}`);
+      continue;
+    }
+    const lesson = (await import(pathToFileURL(file.pathname.replace(/^\/(\w:)/, '$1')).href)).default;
+    const changes = [];
+    if (sheet.vocabCount !== lesson.vocabulary.length) changes.push(`word count: sheet ${sheet.vocabCount}, web ${lesson.vocabulary.length}`);
+    sheet.vocabulary.forEach((w, i) => {
+      const web = lesson.vocabulary[i];
+      // Words are cleaned up on the web (markers removed, capitals ...), so compare meanings in order.
+      if (web?.meaning !== w.meaning) changes.push(`#${i + 1} sheet "${w.word}" = "${w.meaning}" · web "${web?.word}" = "${web?.meaning}"`);
+    });
+    if (sheet.grammar.length !== (lesson.grammar ?? []).length) changes.push(`grammar topics: sheet ${sheet.grammar.length}, web ${(lesson.grammar ?? []).length}`);
+    console.log(`LIST ${n}: ${changes.length ? `${changes.length} difference(s)` : 'same as web'}`);
+    changes.forEach((c) => console.log(`   ${c}`));
+  }
+}
+
 const args = process.argv.slice(2).map(Number).filter(Boolean);
-if (args.length) {
+if (process.argv[2] === 'diff') {
+  await diff();
+} else if (args.length) {
   for (const n of args) {
     const data = await fetchList(n);
     console.log(data ? JSON.stringify(data, null, 2) : `LIST ${n}: not found`);

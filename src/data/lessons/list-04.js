@@ -1,0 +1,95 @@
+// Source: teacher's Google Sheet — LIST 4 (LESSON 8-9)
+import presentContinuousGoingTo from '../exercises/present-continuous-going-to.js';
+
+export default {
+  id: 'list-4',
+  order: 4,
+  title: 'List 4: Holidays & Relationships',
+  description: 'Lessons 8–9 · Present continuous & be going to (future)',
+
+  vocabulary: [
+    { word: 'New Year’s Day', type: 'n', ipa: '/ˌnjuː jɪəz ˈdeɪ/', meaning: 'tết dương lịch', accept: ['new years day'], example: 'We are having a party with our classmates on New Year’s Day.' },
+    { word: 'Valentine’s Day', type: 'n', ipa: '/ˈvæləntaɪnz deɪ/', meaning: 'lễ tình nhân', accept: ['valentines day'], example: 'He is going to buy flowers for his girlfriend on Valentine’s Day.' },
+    { word: 'April Fool’s Day', type: 'n', ipa: '/ˌeɪprəl ˈfuːlz deɪ/', meaning: 'cá tháng tư', note: 'also written April Fools’ Day', accept: ["april fools' day", 'april fools day'], example: 'My brother is going to play a trick on me on April Fool’s Day.' },
+    { word: 'Easter', type: 'n', ipa: '/ˈiːstə(r)/', meaning: 'lễ phục sinh', example: 'My cousin from Australia is visiting us at Easter.' },
+    { word: 'Halloween', type: 'n', ipa: '/ˌhæləʊˈiːn/', meaning: 'lễ hội hóa trang', example: 'The children are going to dress up as ghosts for Halloween.' },
+    { word: 'Thanksgiving', type: 'n', ipa: '/ˌθæŋksˈɡɪvɪŋ/', meaning: 'lễ tạ ơn', example: 'Americans usually eat turkey at Thanksgiving.' },
+    { word: 'Christmas', type: 'n', ipa: '/ˈkrɪsməs/', meaning: 'giáng sinh', example: 'We are going to decorate a Christmas tree this year.' },
+    { word: 'Lunar New Year (Tet)', type: 'n', ipa: '/ˌluːnə njuː ˈjɪə(r)/', meaning: 'tết nguyên đán', accept: ['lunar new year', 'tet'], example: 'My family is going back to our hometown for Lunar New Year.' },
+    { word: 'Hung Kings’ Commemoration Day', type: 'n', ipa: '/hʊŋ kɪŋz kəˌmeməˈreɪʃn deɪ/', meaning: 'giỗ tổ hùng vương', accept: ['hung kings commemoration day'], example: 'Hung Kings’ Commemoration Day is a public holiday in Vietnam.' },
+    { word: 'International Workers’ Day', type: 'n', ipa: '/ˌɪntəˌnæʃnəl ˈwɜːkəz deɪ/', meaning: 'ngày quốc tế lao động (1/5)', accept: ['international workers day'], example: 'We are going on a trip to Da Lat on International Workers’ Day.' },
+    {
+      word: 'National Day / Independence Day',
+      type: 'n',
+      meaning: 'ngày quốc khánh (2/9)',
+      accept: ['National Day', 'Independence Day'],
+      example: 'There is a big fireworks show on National Day.',
+    },
+    { word: 'Mid-Autumn Festival', type: 'n', ipa: '/ˌmɪd ˈɔːtəm ˈfestɪvl/', meaning: 'tết trung thu', example: 'The children are going to carry lanterns at the Mid-Autumn Festival.' },
+    { word: 'public holiday', type: 'n', ipa: '/ˌpʌblɪk ˈhɒlədeɪ/', meaning: 'ngày nghỉ lễ', example: 'Next Monday is a public holiday, so we are going to the beach.' },
+    { word: 'celebrate a holiday', type: 'v phr', ipa: '/ˈselɪbreɪt ə ˈhɒlədeɪ/', meaning: 'kỷ niệm / ăn mừng một ngày lễ', example: 'Many families celebrate a holiday by having a big meal together.' },
+    { word: 'peach blossoms', type: 'n', ipa: '/ˈpiːtʃ ˌblɒsəmz/', meaning: 'hoa đào', example: 'In the North, people decorate their homes with peach blossoms at Tet.' },
+    { word: 'apricot blossoms', type: 'n', ipa: '/ˈeɪprɪkɒt ˌblɒsəmz/', meaning: 'hoa mai', example: 'We are going to buy apricot blossoms at the flower market tomorrow.' },
+    { word: 'lucky money', type: 'n', ipa: '/ˌlʌki ˈmʌni/', meaning: 'tiền lì xì', example: 'Children receive lucky money from their relatives at Tet.' },
+    { word: 'banh chung and banh tet', type: 'n', meaning: 'bánh chưng và bánh tét', accept: ['banh chung', 'banh tet'], example: 'My grandmother is going to make banh chung and banh tet this weekend.' },
+    { word: 'kumquat tree', type: 'n', ipa: '/ˈkʌmkwɒt triː/', meaning: 'cây kim quất', example: 'My father is picking up a kumquat tree this afternoon — he ordered it last week.' },
+    { word: 'candied fruits', type: 'n', ipa: '/ˌkændid ˈfruːts/', meaning: 'mứt', example: 'Guests usually enjoy tea and candied fruits during Tet.' },
+    { word: 'five-fruit tray', type: 'n', meaning: 'mâm ngũ quả', example: 'My mother is going to prepare a five-fruit tray for the ancestral altar.' },
+    { word: 'lion dance', type: 'n', ipa: '/ˈlaɪən dɑːns/', meaning: 'múa lân', example: 'A lion dance team is performing in our street at 8 p.m. tonight.' },
+    { word: 'watch fireworks', type: 'v phr', ipa: '/wɒtʃ ˈfaɪəwɜːks/', meaning: 'xem pháo hoa', example: 'We are going to watch fireworks by the lake on New Year’s Eve.' },
+    { word: 'clean and decorate the house', type: 'v phr', meaning: 'dọn dẹp và trang trí nhà cửa', example: 'We are going to clean and decorate the house before Tet.' },
+    { word: 'visit relatives', type: 'v phr', ipa: '/ˈvɪzɪt ˈrelətɪvz/', meaning: 'thăm họ hàng', example: 'We usually visit relatives on the first day of Tet.' },
+    { word: 'visit a church', type: 'v phr', meaning: 'đi nhà thờ', example: 'My Christian friends visit a church on Christmas Eve.' },
+    { word: 'visit a pagoda', type: 'v phr', ipa: '/ˈvɪzɪt ə pəˈɡəʊdə/', meaning: 'đi chùa', example: 'Many people visit a pagoda at the start of the new year to pray for good luck.' },
+    { word: 'visit ancestral graves', type: 'v phr', ipa: '/ˈvɪzɪt ænˈsestrəl ˈɡreɪvz/', meaning: 'thăm mộ tổ tiên / tảo mộ', example: 'Before Tet, my family is going to visit ancestral graves in our hometown.' },
+    { word: '12 Vietnamese Zodiac signs', type: 'n', ipa: '/ˈzəʊdiæk saɪnz/', meaning: '12 con giáp', accept: ['twelve vietnamese zodiac signs', 'zodiac signs'], example: 'The cat is one of the 12 Vietnamese zodiac signs, instead of the rabbit.' },
+    { word: 'lunar calendar', type: 'n', ipa: '/ˈluːnə ˌkælɪndə(r)/', meaning: 'âm lịch', example: 'The date of Tet is based on the lunar calendar.' },
+    { word: 'acquaintance', type: 'n', ipa: '/əˈkweɪntəns/', meaning: 'người quen', example: 'He isn’t a close friend, just an acquaintance from work.' },
+    { word: 'neighbor', type: 'n', ipa: '/ˈneɪbə(r)/', meaning: 'hàng xóm', note: 'neighbor (US) / neighbour (UK)', accept: ['neighbour'], example: 'Our neighbors are coming over for dinner tonight.' },
+    { word: 'colleague', type: 'n', ipa: '/ˈkɒliːɡ/', meaning: 'đồng nghiệp', example: 'I am having lunch with my colleagues tomorrow.' },
+    { word: 'classmate', type: 'n', ipa: '/ˈklɑːsmeɪt/', meaning: 'bạn cùng lớp', example: 'My classmates and I are going to study together for the IELTS test.' },
+    { word: 'roommate', type: 'n', ipa: '/ˈruːmmeɪt/', meaning: 'bạn cùng phòng', example: 'My roommate is moving out next month.' },
+    { word: 'hang out', type: 'phr v', ipa: '/ˌhæŋ ˈaʊt/', meaning: 'đi chơi, tụ tập', example: 'We are hanging out at the shopping mall this Saturday.' },
+    { word: 'keep in touch', type: 'v phr', meaning: 'giữ liên lạc', accept: ['keep in touch with'], example: 'I’m going to keep in touch with my roommate after graduation.' },
+    { word: 'get along with', type: 'phr v', meaning: 'hòa hợp với, hợp nhau với', accept: ['get along'], example: 'I get along with all my neighbors.' },
+  ],
+
+  grammar: [
+    {
+      id: 'present-continuous-going-to',
+      title: 'Present continuous and be going to (future)',
+      summary: 'Talking about the future: **present continuous** for fixed arrangements, **be going to** for intentions and decisions.',
+      explanation: 'Both the present continuous and be going to can talk about the future, but they are used differently.',
+      forms: [
+        { label: 'Present continuous (arrangements)', lines: ['(+) S + am/is/are + V-ing', '(–) S + am/is/are + not + V-ing', '(?) Am/Is/Are + S + V-ing?'] },
+        { label: 'Be going to (intentions)', lines: ['(+) S + am/is/are + going to + V', '(–) S + am/is/are + not + going to + V', '(?) Am/Is/Are + S + going to + V?'] },
+      ],
+      uses: [
+        {
+          text: '**Present continuous**: future plans or arrangements that are scheduled or agreed quite firmly (the time, place or people are fixed)',
+          example: 'I **am seeing** the dentist at 3 p.m. on Friday.',
+        },
+        {
+          text: '**Be going to**: an intention or decision to do something; the plan is not necessarily arranged in detail',
+          example: 'We **are going to travel** to Thailand next year.',
+        },
+      ],
+      signalWords: [
+        'Future time: tomorrow, tonight, this weekend, next week / month / year, on Friday, at 3 p.m.',
+        'Arrangement clues → present continuous: I’ve booked / arranged / made an appointment, the tickets are bought',
+        'Intention clues → be going to: I’ve decided, I plan to, one day, someday, my New Year’s resolution',
+      ],
+      notes: [
+        'For the future, the present continuous normally needs a **future time** (tomorrow, on Friday ...). Without one, it means *now*.',
+        'With **go**, people usually say *I’m going to the beach* rather than *I’m going to go to the beach*.',
+        'Stative verbs (be, know, like, have = own) are not used in the continuous, so use **be going to**: I’m going to **be** a doctor.',
+      ],
+      commonMistakes: [
+        { wrong: 'I’m going **visit** my grandparents.', right: 'I’m going **to visit** my grandparents.', why: 'be going **to** + base verb.' },
+        { wrong: 'She **going to** buy a kumquat tree.', right: 'She **is going to** buy a kumquat tree.', why: 'Don’t forget am / is / are.' },
+        { wrong: 'One day I **am living** abroad.', right: 'One day I **am going to live** abroad.', why: 'An intention with nothing arranged → be going to.' },
+      ],
+      exercises: presentContinuousGoingTo,
+    },
+  ],
+};

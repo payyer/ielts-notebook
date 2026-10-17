@@ -1,0 +1,67 @@
+// Present continuous & be going to (future) — 50 questions using List 4 (Holidays & Relationships) vocabulary.
+// Both forms are often possible for future plans, so fill-in questions name the form to use,
+// and multiple-choice questions only offer one correct future form.
+export default [
+  // ---- Fill in the blank ----
+  { question: 'We ___ (fly – present continuous) to Hanoi on Friday morning.', answer: 'are flying', explanation: 'An arranged plan: are + V-ing.' },
+  { question: 'My grandmother ___ (make – be going to) banh chung this weekend.', answer: 'is going to make', explanation: 'An intention: is going to + base verb.' },
+  { question: 'I ___ (meet – present continuous) my colleagues for dinner at 7 p.m. tonight.', answer: 'am meeting', explanation: 'A fixed arrangement (time and people) → am meeting.' },
+  { question: 'They ___ (not / visit – present continuous) their relatives this Tet because they are working abroad.', answer: 'are not visiting', explanation: 'Negative: are not + V-ing.' },
+  { question: 'Are you going ___ (watch) fireworks on New Year’s Eve?', answer: 'to watch', explanation: 'be going **to** + base verb.' },
+  { question: 'My father ___ (buy – be going to) a kumquat tree for Tet.', answer: 'is going to buy', explanation: 'An intention: is going to + buy.' },
+  { question: '___ (you / celebrate – be going to) Valentine’s Day with your girlfriend?', answer: 'Are you going to celebrate', explanation: 'Question: Are + you + going to + base verb.' },
+  { question: 'My roommate ___ (move – present continuous) out next month — she has signed a new contract.', answer: 'is moving', explanation: 'Arranged (contract signed) → is moving.' },
+  { question: 'We ___ (clean – be going to) and decorate the house before Tet.', answer: 'are going to clean', explanation: 'An intention: are going to + base verb.' },
+  { question: 'Look at all that sticky rice! Grandma is going ___ (make) banh chung.', answer: 'to make', explanation: 'be going **to** + base verb.' },
+  { question: 'The school ___ (hold – present continuous) a Halloween party on Friday evening.', answer: 'is holding', explanation: 'A scheduled event → is holding.' },
+  { question: 'I ___ (not / give – be going to) lucky money to my cousins this year — I’m broke!', answer: 'am not going to give', explanation: 'Negative intention: am not going to + base verb.' },
+  { question: 'What ___ (you / do – present continuous) on International Workers’ Day?', answer: 'are you doing', explanation: 'Asking about arrangements: What are you doing ...?' },
+  { question: 'My classmates and I ___ (hang – present continuous) out at the shopping mall this Saturday.', answer: 'are hanging', explanation: 'An arranged plan → are hanging out.' },
+  { question: 'She ___ (visit – be going to) a pagoda on the first day of the lunar new year.', answer: 'is going to visit', explanation: 'An intention → is going to visit.' },
+  { question: 'Our neighbours ___ (come – present continuous) over for dinner tonight.', answer: 'are coming', explanation: 'An arrangement for tonight → are coming.' },
+  { question: 'I ___ (keep – be going to) in touch with my classmates after the course.', answer: 'am going to keep', explanation: 'An intention → am going to keep.' },
+  { question: 'We ___ (have – present continuous) a party with our classmates on New Year’s Day.', answer: 'are having', explanation: '"have a party" is an action, so it can be continuous: are having.' },
+  { question: 'When ___ (your family / visit – be going to) your ancestral graves?', answer: 'is your family going to visit', explanation: '"your family" (it) → is ... going to visit.' },
+  { question: 'The children ___ (perform – present continuous) a lion dance at the festival tomorrow.', answer: 'are performing', explanation: 'A scheduled performance → are performing.' },
+  { question: 'I have decided: I ___ (save – be going to) half of my lucky money.', answer: 'am going to save', explanation: '"I have decided" → an intention → am going to save.' },
+  { question: 'He ___ (not / come – present continuous) to the party tonight — he’s ill.', answer: 'is not coming', explanation: 'Negative arrangement → is not coming.' },
+  { question: 'My parents are going ___ (buy) peach blossoms at the flower market tomorrow.', answer: 'to buy', explanation: 'be going **to** + base verb.' },
+  { question: '___ (she / go – present continuous) to the Mid-Autumn Festival with you tonight?', answer: 'Is she going', explanation: 'Question: Is + she + V-ing.' },
+
+  // ---- Multiple choice ----
+  { question: 'I ___ the dentist at 3 p.m. on Friday. I made the appointment last week.', options: ['am seeing', 'see', 'saw', 'am see'], answer: 'am seeing', explanation: 'A fixed appointment → present continuous.' },
+  { question: 'We ___ travel to Thailand next year, but we haven’t booked anything yet.', options: ['are going to', 'are', 'going to', 'will going to'], answer: 'are going to', explanation: 'An intention, not arranged yet → are going to + base verb.' },
+  { question: 'One day, I ___ live abroad.', options: ['am going to', 'am living', 'lived', 'am go to'], answer: 'am going to', explanation: 'An intention with nothing arranged → be going to. "am living" would mean an arrangement or now.' },
+  { question: 'Which sentence is about a fixed arrangement?', options: ['I’m going to learn Chinese one day.', 'I’m meeting my tutor at 10 a.m. tomorrow.', 'I’m going to be a doctor.', 'I’m going to try harder next year.'], answer: 'I’m meeting my tutor at 10 a.m. tomorrow.', explanation: 'A time and a person are fixed → arrangement → present continuous.' },
+  { question: 'My sister ___ going to buy a new ao dai for Tet.', options: ['is', 'are', 'am', 'does'], answer: 'is', explanation: 'she → is going to.' },
+  { question: 'Are you going ___ your relatives this weekend?', options: ['to visit', 'visit', 'visiting', 'visited'], answer: 'to visit', explanation: 'be going **to** + base verb.' },
+  { question: '___ your parents coming to the school party tonight?', options: ['Are', 'Do', 'Is', 'Will'], answer: 'Are', explanation: '"your parents" (they) + V-ing → Are.' },
+  { question: 'My New Year’s resolution: I ___ exercise every day.', options: ['am going to', 'am', 'going to', 'am going'], answer: 'am going to', explanation: 'A resolution is an intention → am going to + base verb.' },
+  { question: 'The lion dance team ___ in our street at 8 p.m. tonight.', options: ['is performing', 'perform', 'performed', 'is perform'], answer: 'is performing', explanation: 'An arranged event → is performing.' },
+  { question: 'We ___ going to watch fireworks this year because of the rain.', options: ['aren’t', 'don’t', 'isn’t', 'haven’t'], answer: 'aren’t', explanation: 'we → are not going to.' },
+  { question: 'She ___ her colleagues for lunch tomorrow — they booked a table yesterday.', options: ['is meeting', 'meets', 'met', 'is meet'], answer: 'is meeting', explanation: 'A booked arrangement → is meeting.' },
+  { question: 'Which sentence is correct?', options: ['I’m going visit my grandparents.', 'I going to visit my grandparents.', 'I’m going to visit my grandparents.', 'I’m go to visit my grandparents.'], answer: 'I’m going to visit my grandparents.', explanation: 'S + am/is/are + going to + base verb.' },
+  { question: 'What ___ you going to do on Lunar New Year’s Eve?', options: ['are', 'do', 'is', 'will'], answer: 'are', explanation: 'you → are ... going to.' },
+
+  // ---- Error correction ----
+  { type: 'correction', question: 'I’m going visit my grandparents at Tet.', answer: ['going to visit', 'going to'], explanation: 'be going **to** + base verb: going to visit.' },
+  { type: 'correction', question: 'She going to buy apricot blossoms tomorrow.', answer: ['is going', 'is going to'], explanation: 'Don’t forget "is": She is going to buy ...' },
+  { type: 'correction', question: 'We are go to the pagoda tomorrow morning.', answer: ['are going', 'going'], explanation: 'Present continuous: are + V-ing → are going.' },
+  { type: 'correction', question: 'They are going to celebrating Christmas in London.', answer: 'celebrate', explanation: 'going to + base verb → celebrate.' },
+  { type: 'correction', question: 'Are you meet your classmates tonight?', answer: 'meeting', explanation: 'Are + you + V-ing → meeting.' },
+  { type: 'correction', question: 'My roommate are moving out next month.', answer: 'is', explanation: '"My roommate" (she/he) → is.' },
+  { type: 'correction', question: 'He is going to decorates the house tomorrow.', answer: 'decorate', explanation: 'going to + base verb → decorate.' },
+  { type: 'correction', question: 'Is your parents going to watch the lion dance?', answer: 'Are', explanation: '"your parents" is plural → Are.' },
+
+  // ---- Rewrite ----
+  { type: 'rewrite', question: 'We are going to clean the house. (–)', answer: 'We are not going to clean the house', explanation: 'Negative: are not going to + base verb.' },
+  { type: 'rewrite', question: 'She is visiting her relatives tomorrow. (?)', answer: 'Is she visiting her relatives tomorrow?', explanation: 'Question: Is + she + V-ing.' },
+  { type: 'rewrite', question: 'I plan to buy a kumquat tree. → I’m going ...', answer: 'I am going to buy a kumquat tree', explanation: 'A plan / intention → am going to + base verb.' },
+  {
+    type: 'rewrite',
+    question: 'I have arranged to meet my acquaintance at 6 p.m. tomorrow. → I’m ...',
+    answer: ['I am meeting my acquaintance at 6 p.m. tomorrow', 'I am meeting my acquaintance at 6 pm tomorrow', 'I am meeting my acquaintance at 6pm tomorrow'],
+    explanation: 'An arrangement → am + V-ing.',
+  },
+  { type: 'rewrite', question: 'They are going to hang out tonight. (?)', answer: 'Are they going to hang out tonight?', explanation: 'Question: Are + they + going to + base verb.' },
+];

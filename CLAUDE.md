@@ -54,10 +54,13 @@ https://docs.google.com/spreadsheets/d/1rH0Q_ztqDhj3Eqb1GpZiK7v88rTwYLSe9i96AK_2
 
 The user will say "cập nhật LIST N" or "cô vừa thêm bài mới". Follow these steps:
 
-1. **Find what's new.** Run `npm run sheet` and compare it with `src/data/lessons/`.
+1. **Find what's new.** Run `npm run sheet -- diff`.
+   - It prints which tabs are **visible** to the class. All LIST tabs are readable even when hidden, but the teacher hides lists the class hasn't reached yet, so a newly visible tab = a new list.
+   - It marks lists with no lesson file as `NEW`, and for existing lists it prints differences: word count, meanings in order, number of grammar topics.
    - For a new list, do steps 2–5.
-   - For an existing list, compare word by word and topic by topic, then apply only the differences (see the progress key rules above).
+   - For a changed list, look closer with `npm run sheet -- N` and apply only the differences (see the progress key rules above).
    - If the user names a specific list, do only that list.
+   - Also check the irregular verb PDF (see below). Compare the extracted V1 list with `verbs.js`, not the file bytes, because each download differs.
 2. **Create `src/data/lessons/list-0N.js`** from `npm run sheet -- N`:
    - `id: 'list-N'`, `order: N`, a title like `List N: <Topic>` (name the topic from the vocab), and `description: 'Lessons X–Y · <grammar titles>'`.
    - Keep every word and meaning exactly as the teacher wrote them, in her order. Clean them up only like this:

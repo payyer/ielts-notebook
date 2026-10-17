@@ -27,7 +27,7 @@ export default {
     { word: 'waste money', type: 'v phr', meaning: 'tiêu tiền lãng phí', example: 'Don’t waste money on things you don’t need.' },
     { word: 'save money', type: 'v phr', meaning: 'tiết kiệm tiền', example: 'I have saved money for a new laptop since January.' },
     { word: 'afford to buy', type: 'v phr', ipa: '/əˈfɔːd tə baɪ/', meaning: 'đủ khả năng mua', example: 'I can’t afford to buy a new phone right now.' },
-    { word: 'broke', type: 'adj', ipa: '/brəʊk/', meaning: 'rỗng túi', example: 'I’m broke until payday.' },
+    { word: 'broke', type: 'adj', ipa: '/brəʊk/', meaning: "rỗng túi (I'm broke)", example: 'I’m broke until payday.' },
     { word: 'financial situation', type: 'n phr', ipa: '/faɪˌnænʃl ˌsɪtʃuˈeɪʃn/', meaning: 'tình hình tài chính', example: 'Her financial situation has improved since she got a new job.' },
     { word: 'standard of living', type: 'n phr', meaning: 'mức sống', example: 'The standard of living in Vietnam has risen a lot over the last 20 years.' },
     { word: 'cost of living', type: 'n phr', meaning: 'chi phí sinh hoạt', example: 'The cost of living in big cities is very high.' },
