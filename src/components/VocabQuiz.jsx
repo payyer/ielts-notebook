@@ -113,6 +113,7 @@ export default function VocabQuiz({ words, storageKey }) {
     setPicked(value);
     const newLog = [...log, { w: q.w, ok, given: ok ? null : value }];
     setLog(newLog);
+    if (typingMode) speak(q.w.word);
     if (newLog.length === questions.length) {
       const pct = Math.round((newLog.filter((l) => l.ok).length / newLog.length) * 100);
       if (best[mode] == null || pct > best[mode]) setBest({ ...best, [mode]: pct });
@@ -179,6 +180,7 @@ export default function VocabQuiz({ words, storageKey }) {
       {answered && (
         <div className={`feedback ${lastOk ? 'good' : 'bad'}`}>
           {lastOk ? '✅ Correct!' : <>❌ Answer: <b>{q.w.word}</b> – {q.w.meaning}</>}
+          {typingMode && <SpeakButton text={q.w.word} />}
           {q.w.example && <div className="example"><em>{q.w.example}</em></div>}
         </div>
       )}
