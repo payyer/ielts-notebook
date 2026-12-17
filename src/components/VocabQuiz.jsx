@@ -179,8 +179,9 @@ export default function VocabQuiz({ words, storageKey }) {
 
       {answered && (
         <div className={`feedback ${lastOk ? 'good' : 'bad'}`}>
-          {lastOk ? '✅ Correct!' : <>❌ Answer: <b>{q.w.word}</b> – {q.w.meaning}</>}
+          {lastOk ? <>✅ Correct! {typingMode && <b>{q.w.word}</b>}</> : <>❌ Answer: <b>{q.w.word}</b> – {q.w.meaning}</>}
           {typingMode && <SpeakButton text={q.w.word} />}
+          {typingMode && q.w.ipa && <span className="ipa"> {q.w.ipa}</span>}
           {q.w.example && <div className="example"><em>{q.w.example}</em></div>}
         </div>
       )}
