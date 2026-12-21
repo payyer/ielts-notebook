@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { shuffle, isCorrect } from '../utils/helpers.js';
 import { speak } from '../utils/speak.js';
 import { useLocalStorage } from '../utils/useLocalStorage.js';
@@ -31,6 +31,22 @@ export default function VocabQuiz({ words, storageKey }) {
   const [input, setInput] = useState('');
   const [log, setLog] = useState([]);
   const [best, setBest] = useLocalStorage(`best:${storageKey}`, {});
+
+  // Word → meaning: the English word is the prompt, so read it aloud on each new question.
+  useEffect(() => {
+    if (mode === 'meaning' && questions && questions[idx]) speak(questions[idx].w.word);
+  }, [mode, questions, idx]);
+
+  // Tab = hear the current word again.
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key !== 'Tab' || !questions || !questions[idx]) return;
+      e.preventDefault();
+      speak(questions[idx].w.word);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [questions, idx]);
 
   if (words.length < 2) return <p className="muted">You need at least 2 words for a quiz.</p>;
 
@@ -113,7 +129,8 @@ export default function VocabQuiz({ words, storageKey }) {
     setPicked(value);
     const newLog = [...log, { w: q.w, ok, given: ok ? null : value }];
     setLog(newLog);
-    if (typingMode) speak(q.w.word);
+    // "Word → meaning" already spoke the word; other modes speak it after answering (it would give the answer away before).
+    if (mode !== 'meaning') speak(q.w.word);
     if (newLog.length === questions.length) {
       const pct = Math.round((newLog.filter((l) => l.ok).length / newLog.length) * 100);
       if (best[mode] == null || pct > best[mode]) setBest({ ...best, [mode]: pct });
@@ -132,7 +149,7 @@ export default function VocabQuiz({ words, storageKey }) {
   return (
     <div className="panel quiz">
       <div className="progress"><div style={{ width: `${(idx / questions.length) * 100}%` }} /></div>
-      <p className="muted">Question {idx + 1} / {questions.length}</p>
+      <p className="muted">Question {idx + 1} / {questions.length} · Press Tab to hear the word again</p>
 
       <div className="prompt">
         {mode === 'meaning' && <>{q.w.word} <SpeakButton text={q.w.word} /></>}
