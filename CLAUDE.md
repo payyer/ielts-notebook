@@ -19,9 +19,10 @@ npm run check            # validate all lesson data (see "Validation" below)
 
 ## Language rules
 
-- **Everything on the site is in English**: UI, grammar explanations, uses, notes, common mistakes, exercises and explanations.
-- **Only a word's `meaning` is in Vietnamese** (the optional `vi` translation of an example is allowed too).
-- The teacher writes grammar in Vietnamese, so translate it into English and keep her structure and example sentences.
+- **Grammar theory is in Vietnamese** so students understand it easily: `summary`, `explanation`, form `label`, `uses[].text`, `notes`, `commonMistakes[].why` and the explanation part of `signalWords`. Keep the English forms being taught in English: example sentences, `forms.lines`, `wrong` / `right`, and the grammar terms themselves.
+- **Everything else on the site is in English**: UI (except the grammar section headings), exercises and their explanations.
+- A word's `meaning` is in Vietnamese (the optional `vi` translation of an example is allowed too).
+- The teacher writes grammar in Vietnamese, so keep her wording and example sentences.
 
 ## Data layout
 

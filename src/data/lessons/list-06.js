@@ -264,11 +264,11 @@ export default {
     {
       "id": "dependent-prepositions",
       "title": "Dependent prepositions",
-      "summary": "Learn the fixed prepositions that follow particular verbs and adjectives.",
-      "explanation": "Dependent prepositions combine with a verb or adjective to form a phrase with a specific meaning. Learn each phrase as a unit. The teacher’s 20 phrases are listed below in their original order.",
+      "summary": "Học các giới từ cố định đi sau một số động từ và tính từ nhất định.",
+      "explanation": "Giới từ đi kèm (dependent prepositions) kết hợp với động từ hoặc tính từ để tạo thành cụm có nghĩa riêng. Hãy học mỗi cụm như một khối. 20 cụm của cô được liệt kê bên dưới theo đúng thứ tự gốc.",
       "forms": [
         {
-          "label": "Verb + preposition",
+          "label": "Động từ + giới từ",
           "lines": [
             "succeed in; look for; spend money on; arrive at",
             "take care of; apologize for; believe in; thank someone for",
@@ -276,7 +276,7 @@ export default {
           ]
         },
         {
-          "label": "Be + adjective + preposition",
+          "label": "Be + tính từ + giới từ",
           "lines": [
             "be suitable for; be interested in; be responsible for",
             "be afraid of; be familiar with; be proud of; be good at",
@@ -284,7 +284,7 @@ export default {
           ]
         },
         {
-          "label": "After a preposition",
+          "label": "Sau giới từ",
           "lines": [
             "preposition + noun / pronoun",
             "preposition + V-ing: succeed in passing; apologize for being late"
@@ -293,108 +293,108 @@ export default {
       ],
       "uses": [
         {
-          "text": "succeed in + noun / -ing: achieve a goal",
+          "text": "succeed in + danh từ / -ing: đạt được mục tiêu",
           "example": "She **succeeded in passing** the exam."
         },
         {
-          "text": "look for + noun: try to find something",
+          "text": "look for + danh từ: cố gắng tìm cái gì",
           "example": "I’m **looking for** my phone."
         },
         {
-          "text": "be suitable for + noun: be right for someone or something",
+          "text": "be suitable for + danh từ: phù hợp với ai/cái gì",
           "example": "This book **is suitable for** beginners."
         },
         {
-          "text": "spend money on + noun: pay for something",
+          "text": "spend money on + danh từ: trả tiền cho cái gì",
           "example": "He **spends** a lot of money **on** games."
         },
         {
-          "text": "arrive at + specific place: reach a small place or building",
+          "text": "arrive at + địa điểm cụ thể: đến một nơi nhỏ hoặc một tòa nhà",
           "example": "We **arrived at** the station early."
         },
         {
-          "text": "be interested in + noun / -ing: want to know or learn more",
+          "text": "be interested in + danh từ / -ing: muốn biết hoặc tìm hiểu thêm",
           "example": "I’m **interested in** music."
         },
         {
-          "text": "be responsible for + noun / -ing: have a duty",
+          "text": "be responsible for + danh từ / -ing: có trách nhiệm",
           "example": "She’s **responsible for** the project."
         },
         {
-          "text": "take care of + noun: look after someone or something",
+          "text": "take care of + danh từ: chăm sóc ai/cái gì",
           "example": "He **takes care of** his grandmother."
         },
         {
-          "text": "be afraid of + noun / -ing: feel fear",
+          "text": "be afraid of + danh từ / -ing: sợ hãi",
           "example": "My sister **is afraid of** spiders."
         },
         {
-          "text": "apologize for + noun / -ing: say sorry for something",
+          "text": "apologize for + danh từ / -ing: xin lỗi vì điều gì",
           "example": "He **apologized for being** late."
         },
         {
-          "text": "be familiar with + noun: know something well",
+          "text": "be familiar with + danh từ: biết rõ, quen thuộc với điều gì",
           "example": "Are you **familiar with** this app?"
         },
         {
-          "text": "believe in + noun: have confidence or faith",
+          "text": "believe in + danh từ: tin tưởng",
           "example": "I **believe in** hard work."
         },
         {
-          "text": "thank someone for + noun / -ing: express gratitude",
+          "text": "thank someone for + danh từ / -ing: cảm ơn ai về điều gì",
           "example": "She **thanked** me **for** my help."
         },
         {
-          "text": "be proud of + noun / -ing: feel pleased about an achievement",
+          "text": "be proud of + danh từ / -ing: tự hào về thành tích",
           "example": "His parents **are proud of** him."
         },
         {
-          "text": "be good at + noun / -ing: have a skill",
+          "text": "be good at + danh từ / -ing: giỏi về một kỹ năng",
           "example": "She’s **good at** English."
         },
         {
-          "text": "be angry with + person: feel anger towards someone",
+          "text": "be angry with + người: giận ai",
           "example": "My teacher **was angry with** me."
         },
         {
-          "text": "be worried about + noun / -ing: feel concern",
+          "text": "be worried about + danh từ / -ing: lo lắng",
           "example": "I’m **worried about** tomorrow’s test."
         },
         {
-          "text": "be famous for + noun / -ing: be well known for something",
+          "text": "be famous for + danh từ / -ing: nổi tiếng về điều gì",
           "example": "Italy **is famous for** its food."
         },
         {
-          "text": "listen to + noun: pay attention to sound or speech",
+          "text": "listen to + danh từ: chú ý lắng nghe âm thanh hoặc lời nói",
           "example": "Please **listen to** your teacher."
         },
         {
-          "text": "belong to + noun: be owned by someone",
+          "text": "belong to + danh từ: thuộc về ai",
           "example": "This bag **belongs to** Sarah."
         }
       ],
       "signalWords": [],
       "notes": [
-        "There is no single preposition rule for all verbs and adjectives: learn each combination together.",
-        "When a verb follows a preposition, use the -ing form: interested in **learning**.",
-        "Use **arrive at** for a station or building and **arrive in** for a city or country.",
-        "Use **angry with** a person and **angry about** a situation."
+        "Không có một quy tắc giới từ chung cho mọi động từ và tính từ: hãy học từng cụm kết hợp.",
+        "Khi sau giới từ là một động từ, dùng dạng -ing: interested in **learning**.",
+        "Dùng **arrive at** cho nhà ga hoặc tòa nhà, **arrive in** cho thành phố hoặc quốc gia.",
+        "Dùng **angry with** + người và **angry about** + sự việc."
       ],
       "commonMistakes": [
         {
           "wrong": "She is interested **on** healthy food.",
           "right": "She is interested **in** healthy food.",
-          "why": "The fixed phrase is interested in."
+          "why": "Cụm cố định là interested in."
         },
         {
           "wrong": "He apologized for **be** late.",
           "right": "He apologized for **being** late.",
-          "why": "A verb after a preposition takes the -ing form."
+          "why": "Động từ đứng sau giới từ phải ở dạng -ing."
         },
         {
           "wrong": "Please listen **the nurse**.",
           "right": "Please listen **to the nurse**.",
-          "why": "Listen needs to before its object."
+          "why": "Listen cần có to trước tân ngữ."
         }
       ],
       "exercises": exercises0
@@ -402,25 +402,25 @@ export default {
     {
       "id": "adjectives-ed-ing",
       "title": "Adjectives ending in -ed / -ing",
-      "summary": "Use -ed adjectives for feelings and -ing adjectives for what causes those feelings.",
-      "explanation": "An -ed adjective describes the feeling or state of a person affected by something. An -ing adjective describes the person, thing or event that causes the feeling.",
+      "summary": "Dùng tính từ -ed cho cảm xúc và tính từ -ing cho điều gây ra cảm xúc đó.",
+      "explanation": "Tính từ -ed miêu tả cảm xúc hoặc trạng thái của người chịu tác động. Tính từ -ing miêu tả người, vật hoặc sự việc gây ra cảm xúc đó.",
       "forms": [
         {
-          "label": "Feeling: -ed",
+          "label": "Cảm xúc: -ed",
           "lines": [
             "S + be / feel + adjective-ed",
             "I am bored."
           ]
         },
         {
-          "label": "Cause: -ing",
+          "label": "Nguyên nhân: -ing",
           "lines": [
             "S + be + adjective-ing",
             "The movie is boring."
           ]
         },
         {
-          "label": "The teacher’s common adjective pairs",
+          "label": "Các cặp tính từ thông dụng của cô",
           "lines": [
             "bored / boring",
             "interested / interesting",
@@ -439,84 +439,84 @@ export default {
       ],
       "uses": [
         {
-          "text": "Describe a feeling or state caused by someone or something else.",
+          "text": "Miêu tả cảm xúc hoặc trạng thái do ai/cái gì khác gây ra.",
           "example": "I **am bored**."
         },
         {
-          "text": "Describe the quality that causes an emotion.",
+          "text": "Miêu tả đặc điểm gây ra cảm xúc.",
           "example": "The movie **is boring**."
         },
         {
-          "text": "bored / boring: feeling boredom / causing boredom.",
+          "text": "bored / boring: cảm thấy chán / gây ra sự chán.",
           "example": "I’m **bored** because the lesson is **boring**."
         },
         {
-          "text": "interested / interesting: feeling interest / causing interest.",
+          "text": "interested / interesting: cảm thấy hứng thú / gây hứng thú.",
           "example": "I’m **interested** in this **interesting** book."
         },
         {
-          "text": "excited / exciting: feeling excitement / causing excitement.",
+          "text": "excited / exciting: cảm thấy phấn khích / gây phấn khích.",
           "example": "The children are **excited** about the **exciting** trip."
         },
         {
-          "text": "surprised / surprising: feeling surprise / causing surprise.",
+          "text": "surprised / surprising: cảm thấy ngạc nhiên / gây ngạc nhiên.",
           "example": "I was **surprised** by the **surprising** news."
         },
         {
-          "text": "tired / tiring: feeling tiredness / causing tiredness.",
+          "text": "tired / tiring: cảm thấy mệt / gây mệt.",
           "example": "I’m **tired** because the journey was **tiring**."
         },
         {
-          "text": "worried / worrying: feeling worry / causing worry.",
+          "text": "worried / worrying: cảm thấy lo lắng / gây lo lắng.",
           "example": "She is **worried** about the **worrying** situation."
         },
         {
-          "text": "confused / confusing: feeling confusion / causing confusion.",
+          "text": "confused / confusing: cảm thấy bối rối / gây bối rối.",
           "example": "I’m **confused** because the instructions are **confusing**."
         },
         {
-          "text": "disappointed / disappointing: feeling disappointment / causing disappointment.",
+          "text": "disappointed / disappointing: cảm thấy thất vọng / gây thất vọng.",
           "example": "We were **disappointed** with the **disappointing** result."
         },
         {
-          "text": "frightened / frightening: feeling fear / causing fear.",
+          "text": "frightened / frightening: cảm thấy sợ / gây sợ hãi.",
           "example": "The children were **frightened** by the **frightening** noise."
         },
         {
-          "text": "amazed / amazing: feeling amazement / causing amazement.",
+          "text": "amazed / amazing: cảm thấy kinh ngạc / gây kinh ngạc.",
           "example": "I was **amazed** by the **amazing** view."
         },
         {
-          "text": "annoyed / annoying: feeling annoyance / causing annoyance.",
+          "text": "annoyed / annoying: cảm thấy bực mình / gây bực mình.",
           "example": "I’m **annoyed** by that **annoying** noise."
         },
         {
-          "text": "embarrassed / embarrassing: feeling embarrassment / causing embarrassment.",
+          "text": "embarrassed / embarrassing: cảm thấy xấu hổ / gây xấu hổ.",
           "example": "He felt **embarrassed** because it was an **embarrassing** mistake."
         }
       ],
       "signalWords": [],
       "notes": [
-        "Choose according to meaning: **I am bored** describes my feeling; **I am boring** means I cause boredom.",
-        "People can also be interesting, boring or annoying when they cause those feelings in others.",
-        "Learn adjective and preposition combinations: interested **in**, excited **about**, worried **about**.",
-        "Learn the pairs as vocabulary rather than changing every adjective ending in -ed mechanically: tired / tiring, bored / boring, exhausted / exhausting."
+        "Chọn theo nghĩa: **I am bored** miêu tả cảm xúc của tôi; **I am boring** nghĩa là tôi gây ra sự chán.",
+        "Con người cũng có thể là interesting, boring hay annoying khi họ gây ra những cảm xúc đó cho người khác.",
+        "Học các cụm tính từ + giới từ: interested **in**, excited **about**, worried **about**.",
+        "Hãy học các cặp từ như từ vựng, đừng máy móc đổi mọi tính từ đuôi -ed: tired / tiring, bored / boring, exhausted / exhausting."
       ],
       "commonMistakes": [
         {
           "wrong": "I am **boring** because the lesson is dull.",
           "right": "I am **bored** because the lesson is dull.",
-          "why": "Use bored for the feeling caused by the lesson."
+          "why": "Dùng bored cho cảm xúc do bài học gây ra."
         },
         {
           "wrong": "The instructions are **confused**.",
           "right": "The instructions are **confusing**.",
-          "why": "The instructions cause confusion."
+          "why": "Bản hướng dẫn gây ra sự bối rối."
         },
         {
           "wrong": "She felt **embarrassing** after the mistake.",
           "right": "She felt **embarrassed** after the mistake.",
-          "why": "Use embarrassed for her feeling."
+          "why": "Dùng embarrassed cho cảm xúc của cô ấy."
         }
       ],
       "exercises": exercises1

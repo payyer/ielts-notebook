@@ -516,10 +516,10 @@ export default {
     {
       "id": "comparatives-superlatives",
       "title": "Comparatives and superlatives",
-      "summary": "Compare two people or things with -er / more, and identify an extreme within a group with -est / the most.",
+      "summary": "So sánh hai người/vật bằng -er / more, và chỉ mức cao nhất trong một nhóm bằng -est / the most.",
       "forms": [
         {
-          "label": "1. Comparatives: compare two people, things or situations",
+          "label": "1. So sánh hơn: so sánh hai người, vật hoặc tình huống",
           "lines": [
             "Short adjective: S + be + adjective-er + than + noun / pronoun",
             "Long adjective: S + be + more + adjective + than + noun / pronoun",
@@ -527,14 +527,14 @@ export default {
           ]
         },
         {
-          "label": "2. Superlatives: compare one member with a group of three or more",
+          "label": "2. So sánh nhất: so sánh một thành viên với nhóm từ ba trở lên",
           "lines": [
             "Short adjective: S + be + the + adjective-est + ...",
             "Long adjective: S + be + the most + adjective + ..."
           ]
         },
         {
-          "label": "3. Spelling rules",
+          "label": "3. Quy tắc chính tả",
           "lines": [
             "Most short adjectives: old → older → the oldest; fast → faster → the fastest",
             "Final -e: nice → nicer → the nicest; large → larger → the largest",
@@ -544,7 +544,7 @@ export default {
           ]
         },
         {
-          "label": "4. Irregular forms",
+          "label": "4. Dạng bất quy tắc",
           "lines": [
             "good → better → the best",
             "bad → worse → the worst",
@@ -556,59 +556,59 @@ export default {
       ],
       "uses": [
         {
-          "text": "Compare two people or things using a short adjective.",
+          "text": "So sánh hai người hoặc vật bằng tính từ ngắn.",
           "example": "Tom **is taller than** Jack."
         },
         {
-          "text": "Compare two people or things using a long adjective.",
+          "text": "So sánh hai người hoặc vật bằng tính từ dài.",
           "example": "This book **is more interesting than** that one."
         },
         {
-          "text": "Put much before a comparative to emphasize a large difference.",
+          "text": "Đặt much trước dạng so sánh hơn để nhấn mạnh sự khác biệt lớn.",
           "example": "My brother **is much taller than** me."
         },
         {
-          "text": "Use much with more + a long adjective as well.",
+          "text": "Cũng có thể dùng much với more + tính từ dài.",
           "example": "This hotel **is much more expensive than** that one."
         },
         {
-          "text": "Identify the highest degree within a group using a short adjective.",
+          "text": "Chỉ mức cao nhất trong một nhóm bằng tính từ ngắn.",
           "example": "Tom **is the tallest** student in the class."
         },
         {
-          "text": "Identify the highest degree within a group using a long adjective.",
+          "text": "Chỉ mức cao nhất trong một nhóm bằng tính từ dài.",
           "example": "This **is the most interesting** book I’ve read."
         }
       ],
       "signalWords": [
-        "than (comparative)",
-        "the ... in / of a group (superlative)",
-        "much + comparative",
-        "the ... I have ever ..."
+        "than (so sánh hơn)",
+        "the ... in / of a group (so sánh nhất)",
+        "much + so sánh hơn",
+        "the ... I have ever ... (... nhất mà tôi từng ...)"
       ],
       "notes": [
-        "Use **the** before a superlative in the patterns above.",
-        "Do not combine more with -er or most with -est: **lighter**, not more lighter.",
-        "Most one-syllable adjectives take -er / -est; many longer adjectives take more / the most. Two-syllable adjectives vary, so learn their forms.",
-        "Double the final consonant in short stressed consonant-vowel-consonant adjectives such as big and hot; do not double final w, x or y.",
-        "Both farther / further and farthest / furthest can refer to physical distance.",
-        "Use less / the least with uncountable amounts; use fewer / the fewest with plural countable nouns."
+        "Dùng **the** trước dạng so sánh nhất trong các mẫu trên.",
+        "Không dùng cùng lúc more với -er hoặc most với -est: **lighter**, không phải more lighter.",
+        "Hầu hết tính từ một âm tiết dùng -er / -est; nhiều tính từ dài hơn dùng more / the most. Tính từ hai âm tiết thay đổi tùy từ, nên hãy học từng từ.",
+        "Gấp đôi phụ âm cuối với tính từ ngắn có dạng phụ âm-nguyên âm-phụ âm như big và hot; không gấp đôi w, x, y ở cuối.",
+        "Cả farther / further và farthest / furthest đều có thể chỉ khoảng cách vật lý.",
+        "Dùng less / the least với danh từ không đếm được; dùng fewer / the fewest với danh từ đếm được số nhiều."
       ],
       "commonMistakes": [
         {
           "wrong": "This racket is **more lighter** than mine.",
           "right": "This racket is **lighter** than mine.",
-          "why": "Use either -er or more, not both."
+          "why": "Dùng -er hoặc more, không dùng cả hai."
         },
         {
           "wrong": "That is **the most tall** building.",
           "right": "That is **the tallest** building.",
-          "why": "Tall takes -est."
+          "why": "Tall dùng -est."
         },
         {
           "wrong": "Her symptoms are **badder** than yesterday.",
           "right": "Her symptoms are **worse** than yesterday.",
-          "why": "Bad has the irregular comparative worse."
+          "why": "Bad có dạng so sánh hơn bất quy tắc là worse."
         }
       ],
       "exercises": exercises0
@@ -616,24 +616,24 @@ export default {
     {
       "id": "used-to",
       "title": "Used to",
-      "summary": "Describe past habits or states that are no longer true.",
+      "summary": "Miêu tả thói quen hoặc trạng thái trong quá khứ mà bây giờ không còn đúng nữa.",
       "forms": [
         {
-          "label": "Affirmative",
+          "label": "Khẳng định",
           "lines": [
             "S + used to + base verb",
             "I used to play football."
           ]
         },
         {
-          "label": "Negative",
+          "label": "Phủ định",
           "lines": [
             "S + did not / didn’t + use to + base verb",
             "I didn’t use to play football."
           ]
         },
         {
-          "label": "Question (practice extension)",
+          "label": "Nghi vấn (phần mở rộng để luyện tập)",
           "lines": [
             "Did + S + use to + base verb?",
             "Did you use to play football?"
@@ -642,44 +642,44 @@ export default {
       ],
       "uses": [
         {
-          "text": "Talk about a habit that happened regularly in the past but has stopped.",
+          "text": "Nói về thói quen từng xảy ra đều đặn trong quá khứ nhưng đã chấm dứt.",
           "example": "I **used to play** football."
         },
         {
-          "text": "Say that something was not a past habit, even if it happens now.",
+          "text": "Nói rằng điều gì không phải là thói quen trong quá khứ, dù bây giờ có xảy ra.",
           "example": "I **didn’t use to play** football."
         },
         {
-          "text": "Describe a past state that is no longer true.",
+          "text": "Miêu tả trạng thái trong quá khứ mà bây giờ không còn đúng.",
           "example": "This building **used to be** a gallery, but now it is a gym."
         }
       ],
       "signalWords": [
-        "in the past / when I was younger (with a discontinued habit or state)",
-        "but now ... / no longer ... / not ... anymore"
+        "in the past / when I was younger (với thói quen hoặc trạng thái đã chấm dứt)",
+        "but now ... / no longer ... / not ... anymore (nhưng bây giờ ... / không còn ... nữa)"
       ],
       "notes": [
-        "Used to is followed by the base verb: used to **play**, not used to played.",
-        "After **did / did not**, use **use to**, without -d.",
-        "Used to can describe repeated actions and states. Use the past simple for a single finished event.",
-        "The teacher provides affirmative and negative forms; the question form is included here to support practice.",
-        "Do not confuse **used to + base verb** (a past habit) with **be used to + noun / -ing** (be accustomed to something)."
+        "Sau used to là động từ nguyên mẫu: used to **play**, không phải used to played.",
+        "Sau **did / did not** dùng **use to**, không có -d.",
+        "Used to có thể diễn tả hành động lặp lại và trạng thái. Dùng quá khứ đơn cho một sự việc đơn lẻ đã kết thúc.",
+        "Cô giáo chỉ dạy dạng khẳng định và phủ định; dạng nghi vấn được thêm vào đây để luyện tập.",
+        "Đừng nhầm **used to + động từ nguyên mẫu** (thói quen trong quá khứ) với **be used to + danh từ / -ing** (quen với điều gì)."
       ],
       "commonMistakes": [
         {
           "wrong": "I used to **played** tennis.",
           "right": "I used to **play** tennis.",
-          "why": "Use the base verb after used to."
+          "why": "Dùng động từ nguyên mẫu sau used to."
         },
         {
           "wrong": "She didn’t **used to** like swimming.",
           "right": "She didn’t **use to** like swimming.",
-          "why": "Did already marks the past."
+          "why": "Did đã thể hiện thì quá khứ rồi."
         },
         {
           "wrong": "Did he **used to** play rugby?",
           "right": "Did he **use to** play rugby?",
-          "why": "Use the base form use after did."
+          "why": "Dùng dạng nguyên mẫu use sau did."
         }
       ],
       "exercises": exercises1
@@ -687,11 +687,11 @@ export default {
     {
       "id": "passive-voice",
       "title": "The passive",
-      "summary": "Emphasize the person or thing affected by an action: be + past participle.",
-      "explanation": "Use the passive when the person or thing receiving an action matters more than the person performing it.",
+      "summary": "Nhấn mạnh người hoặc vật chịu tác động của hành động: be + quá khứ phân từ.",
+      "explanation": "Dùng câu bị động khi người/vật nhận hành động quan trọng hơn người thực hiện hành động.",
       "forms": [
         {
-          "label": "1. Present simple passive",
+          "label": "1. Bị động hiện tại đơn",
           "lines": [
             "S + am / is / are + V3 / -ed",
             "Negative: S + am / is / are + not + V3 / -ed",
@@ -699,7 +699,7 @@ export default {
           ]
         },
         {
-          "label": "2. Past simple passive",
+          "label": "2. Bị động quá khứ đơn",
           "lines": [
             "S + was / were + V3 / -ed",
             "Negative: S + was / were + not + V3 / -ed",
@@ -707,7 +707,7 @@ export default {
           ]
         },
         {
-          "label": "3. Active → passive",
+          "label": "3. Chủ động → bị động",
           "lines": [
             "Active: subject + verb + object",
             "Passive: active object + be + V3 / -ed (+ by + active subject)",
@@ -717,53 +717,53 @@ export default {
       ],
       "uses": [
         {
-          "text": "Present simple passive: describe a general fact or repeated action.",
+          "text": "Bị động hiện tại đơn: miêu tả sự thật chung hoặc hành động lặp lại.",
           "example": "English **is spoken** in many countries."
         },
         {
-          "text": "Present simple passive with a plural subject.",
+          "text": "Bị động hiện tại đơn với chủ ngữ số nhiều.",
           "example": "These cars **are made** in Japan."
         },
         {
-          "text": "Past simple passive: describe a completed past action.",
+          "text": "Bị động quá khứ đơn: miêu tả hành động đã hoàn tất trong quá khứ.",
           "example": "The bridge **was built** in 1990."
         },
         {
-          "text": "Past simple passive with a plural subject.",
+          "text": "Bị động quá khứ đơn với chủ ngữ số nhiều.",
           "example": "The windows **were broken** yesterday."
         },
         {
-          "text": "Move the active object into subject position when it is the focus. Active: People grow coffee in Brazil.",
+          "text": "Đưa tân ngữ của câu chủ động lên làm chủ ngữ khi muốn nhấn mạnh nó. Câu chủ động: People grow coffee in Brazil.",
           "example": "Coffee **is grown** in Brazil."
         }
       ],
       "signalWords": [
-        "every day / usually / generally (present simple context)",
-        "yesterday / last ... / in 1990 (past simple context)",
-        "by + agent (when the agent is included)"
+        "every day / usually / generally (ngữ cảnh hiện tại đơn)",
+        "yesterday / last ... / in 1990 (ngữ cảnh quá khứ đơn)",
+        "by + tác nhân (khi có nêu tác nhân)"
       ],
       "notes": [
-        "Use a past participle (V3), not the past simple form: was **written**, not was wrote.",
-        "The new subject determines be: the helmet **is** checked; the helmets **are** checked.",
-        "Use **by** for the agent when it is useful. Omit an unknown or obvious agent such as people or someone.",
-        "Only verbs with an object can normally form this type of passive; arrive does not become is arrived.",
-        "Time expressions help choose the tense but do not by themselves determine whether a sentence is active or passive."
+        "Dùng quá khứ phân từ (V3), không dùng dạng quá khứ đơn: was **written**, không phải was wrote.",
+        "Chủ ngữ mới quyết định dạng của be: the helmet **is** checked; the helmets **are** checked.",
+        "Dùng **by** cho tác nhân khi cần thiết. Bỏ tác nhân nếu không rõ hoặc hiển nhiên như people hay someone.",
+        "Thông thường chỉ động từ có tân ngữ mới chuyển được sang bị động; arrive không thành is arrived.",
+        "Trạng từ thời gian giúp chọn thì nhưng không tự quyết định câu là chủ động hay bị động."
       ],
       "commonMistakes": [
         {
           "wrong": "The bridge was **build** in 1990.",
           "right": "The bridge was **built** in 1990.",
-          "why": "The passive needs the past participle built."
+          "why": "Câu bị động cần quá khứ phân từ built."
         },
         {
           "wrong": "The helmets **is** checked every day.",
           "right": "The helmets **are** checked every day.",
-          "why": "A plural subject needs are."
+          "why": "Chủ ngữ số nhiều cần are."
         },
         {
           "wrong": "The paintings were **took** to the gallery.",
           "right": "The paintings were **taken** to the gallery.",
-          "why": "Taken is the past participle of take."
+          "why": "Taken là quá khứ phân từ của take."
         }
       ],
       "exercises": exercises2

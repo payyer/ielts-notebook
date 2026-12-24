@@ -217,7 +217,7 @@ function CheatSheet() {
                 {t.summary && <p><Rich text={t.summary} /></p>}
                 <GrammarForms topic={t} />
                 {t.signalWords?.length > 0 && (
-                  <p className="small"><b>Signal words:</b> {t.signalWords.join(' · ')}</p>
+                  <p className="small"><b>Dấu hiệu nhận biết:</b> {t.signalWords.join(' · ')}</p>
                 )}
                 {t.notes?.length > 0 && (
                   <ul className="small">{t.notes.map((n, j) => <li key={j}><Rich text={n} /></li>)}</ul>

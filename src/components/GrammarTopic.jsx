@@ -37,14 +37,14 @@ export default function GrammarTopic({ topic }) {
 
         {(topic.forms?.length > 0 || topic.structures?.length > 0) && (
           <>
-            <h4>1. Form</h4>
+            <h4>1. Cấu trúc</h4>
             <GrammarForms topic={topic} />
           </>
         )}
 
         {topic.uses?.length > 0 && (
           <>
-            <h4>2. Use</h4>
+            <h4>2. Cách dùng</h4>
             <ol className="uses">
               {topic.uses.map((u, j) => (
                 <li key={j}>
@@ -62,7 +62,7 @@ export default function GrammarTopic({ topic }) {
 
         {topic.signalWords?.length > 0 && (
           <>
-            <h4>3. Signal words</h4>
+            <h4>3. Dấu hiệu nhận biết</h4>
             <ul className="signal-words">
               {topic.signalWords.map((s, j) => <li key={j}><Rich text={s} /></li>)}
             </ul>
@@ -71,7 +71,7 @@ export default function GrammarTopic({ topic }) {
 
         {topic.examples?.length > 0 && (
           <>
-            <h4>Examples</h4>
+            <h4>Ví dụ</h4>
             <ul className="examples">
               {topic.examples.map((ex, j) => (
                 <li key={j}>
@@ -85,14 +85,14 @@ export default function GrammarTopic({ topic }) {
 
         {topic.notes?.length > 0 && (
           <div className="notes">
-            <h4>📌 Notes</h4>
+            <h4>📌 Ghi chú</h4>
             <ul>{topic.notes.map((n, j) => <li key={j}><Rich text={n} /></li>)}</ul>
           </div>
         )}
 
         {topic.commonMistakes?.length > 0 && (
           <div className="mistakes-box">
-            <h4>⚠️ Common mistakes</h4>
+            <h4>⚠️ Lỗi thường gặp</h4>
             {topic.commonMistakes.map((m, j) => (
               <div key={j} className="mistake">
                 <div className="wrong-line">✗ <Rich text={m.wrong} /></div>
